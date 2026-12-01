@@ -1,0 +1,46 @@
+﻿{
+    "policy_name": "Company Employee Leave Policy",
+    "version": "1.0",
+    "effective_year": 2026,
+    "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+    ],
+    "leave_types": {
+        "casual_leave": {
+            "display_name": "Casual Leave",
+            "description": "For personal matters and short-term requirements.",
+            "annual_entitlement": 12,
+            "advance_notice_days": 2,
+            "max_consecutive_days": 3,
+            "requires_documentation": false
+        },
+        "sick_leave": {
+            "display_name": "Sick Leave",
+            "description": "For illness or medical requirements.",
+            "annual_entitlement": 10,
+            "advance_notice_days": 0,
+            "max_consecutive_days": 10,
+            "requires_documentation": true,
+            "documentation_after_days": 2
+        },
+        "earned_leave": {
+            "display_name": "Earned Leave",
+            "description": "For planned vacations and personal requirements.",
+            "annual_entitlement": 15,
+            "advance_notice_days": 7,
+            "max_consecutive_days": 10,
+            "requires_documentation": false
+        }
+    },
+    "general_rules": {
+        "weekends_excluded": true,
+        "company_holidays_excluded": true,
+        "leave_balance_must_be_sufficient": true,
+        "employee_confirmation_required": true,
+        "leave_requires_manager_approval": true
+    }
+}

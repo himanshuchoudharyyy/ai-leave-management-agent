@@ -1,0 +1,62 @@
+﻿[
+    {
+        "employee_id": "EMP001",
+        "leave_types": {
+            "casual_leave": {
+                "total": 12,
+                "used": 4,
+                "available": 8
+            },
+            "sick_leave": {
+                "total": 10,
+                "used": 2,
+                "available": 8
+            },
+            "earned_leave": {
+                "total": 15,
+                "used": 3,
+                "available": 12
+            }
+        }
+    },
+    {
+        "employee_id": "EMP002",
+        "leave_types": {
+            "casual_leave": {
+                "total": 12,
+                "used": 2,
+                "available": 10
+            },
+            "sick_leave": {
+                "total": 10,
+                "used": 1,
+                "available": 9
+            },
+            "earned_leave": {
+                "total": 15,
+                "used": 5,
+                "available": 10
+            }
+        }
+    },
+    {
+        "employee_id": "EMP003",
+        "leave_types": {
+            "casual_leave": {
+                "total": 12,
+                "used": 10,
+                "available": 2
+            },
+            "sick_leave": {
+                "total": 10,
+                "used": 4,
+                "available": 6
+            },
+            "earned_leave": {
+                "total": 15,
+                "used": 5,
+                "available": 10
+            }
+        }
+    }
+]
