@@ -1,4 +1,4 @@
-# AI-Powered Employee Leave Management Agent
+﻿# AI-Powered Employee Leave Management Agent
 
 An AI-powered Employee Leave Management System built using Python and Google's Gemini API. The application uses Gemini function calling to understand employee queries, select appropriate tools, and interact with a Python-based leave management system.
 
@@ -142,31 +142,31 @@ Duplicate approvals are prevented.
 
 ```text
 ai-leave-management-agent/
-│
-├── agent.py
-├── config.py
-├── gemini_client.py
-├── main.py
-├── manager.py
-├── tools.py
-│
-├── data/
-│   ├── employees.json
-│   ├── managers.json
-│   ├── leave_balances.json
-│   ├── leave_policy.json
-│   ├── holidays.json
-│   └── leave_applications.json
-│
-├── tests/
-│   └── test_tools.py
-│
-├── docs/
-│
-├── requirements.txt
-├── .gitignore
-├── .env
-└── README.md
+â”‚
+â”œâ”€â”€ agent.py
+â”œâ”€â”€ config.py
+â”œâ”€â”€ gemini_client.py
+â”œâ”€â”€ main.py
+â”œâ”€â”€ manager.py
+â”œâ”€â”€ tools.py
+â”‚
+â”œâ”€â”€ data/
+â”‚   â”œâ”€â”€ employees.json
+â”‚   â”œâ”€â”€ managers.json
+â”‚   â”œâ”€â”€ leave_balances.json
+â”‚   â”œâ”€â”€ leave_policy.json
+â”‚   â”œâ”€â”€ holidays.json
+â”‚   â””â”€â”€ leave_applications.json
+â”‚
+â”œâ”€â”€ tests/
+â”‚   â””â”€â”€ test_tools.py
+â”‚
+â”œâ”€â”€ docs/
+â”‚
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ .env
+â””â”€â”€ README.md
 ```
 
 ### Main Files
@@ -193,7 +193,7 @@ ai-leave-management-agent/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/himanshuchoudharyyy/ai-leave-management-agent.git
 ```
 
 ```bash
